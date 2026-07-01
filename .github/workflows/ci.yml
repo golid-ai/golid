@@ -286,7 +286,7 @@ jobs:
         run: go tool cover -func=coverage.out | tail -1
 
       - name: Upload Coverage
-        uses: codecov/codecov-action@v6
+        uses: codecov/codecov-action@v7
         with:
           flags: backend
           files: backend/coverage.out
@@ -346,7 +346,7 @@ jobs:
         run: npm run test:coverage
 
       - name: Upload Coverage
-        uses: codecov/codecov-action@v6
+        uses: codecov/codecov-action@v7
         with:
           flags: frontend
           files: frontend/coverage/lcov.info
