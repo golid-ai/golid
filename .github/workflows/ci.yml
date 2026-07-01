@@ -182,7 +182,7 @@ jobs:
         run: go install golang.org/x/vuln/cmd/govulncheck@v1.1.4 && govulncheck ./...
 
       - name: Upload unit coverage
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: backend-coverage-unit
           path: backend/coverage-unit.out
@@ -237,7 +237,7 @@ jobs:
           TEST_MIGRATIONS_PATH: ${{ github.workspace }}/backend/migrations
 
       - name: Upload integration coverage
-        uses: actions/upload-artifact@v6
+        uses: actions/upload-artifact@v7
         with:
           name: backend-coverage-integration-${{ matrix.shard }}
           path: backend/coverage-integration-${{ matrix.shard }}.out
