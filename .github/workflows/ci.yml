@@ -265,7 +265,7 @@ jobs:
           # Merge-only job — no compile; skip build cache restore (avoids stale tar warnings).
           cache: false
 
-      - uses: actions/download-artifact@v7
+      - uses: actions/download-artifact@v8
         with:
           pattern: backend-coverage-*
           merge-multiple: true
